@@ -1,0 +1,11 @@
+
+Video 3: makemore part 2
+
+Current model isn't that good due to being single character context. But taking more than one character blows up the number of possibilities and you need way too much power. Inefficient.
+Maintain a list of contexts and a list of outputs (X and Y)
+
+Each character now gets 2 leaarned embeeding numbers which will be used by 100 hidden neurons
+
+A baseline bias will be there for each output character. Which will help more common letters show up more.
+
+
