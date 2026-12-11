@@ -4,8 +4,18 @@ Video 3: makemore part 2
 Current model isn't that good due to being single character context. But taking more than one character blows up the number of possibilities and you need way too much power. Inefficient.
 Maintain a list of contexts and a list of outputs (X and Y)
 
-Each character now gets 2 leaarned embeeding numbers which will be used by 100 hidden neurons
+Each character now gets 2 learned embedding numbers which will be used by 100 hidden neurons
 
 A baseline bias will be there for each output character. Which will help more common letters show up more.
 
+cross_entropy == forward passing == finds log likelihood.
+adjust learning rate to have the least loss.
+
+
+training split, dev/validation split and test split are 80, 10, 10% of the training data.
+
+training == trains parameters
+validation= trains hyperparameters
+
+overfitting is bad because of deterministication
 
