@@ -1,0 +1,9 @@
+issues:
+1. The previous makemore had very high initial loss.
+To fix that, we need an initial values list of almost 0 each.
+So our initial loss will be closer to 0.
+
+2.values of elements of hidden layer are 1 and -1 a lot, which kills gradient and is bad for loss.
+To fix it, we need to initialise a better hidden layer.
+
+
