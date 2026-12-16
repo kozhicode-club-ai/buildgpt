@@ -6,4 +6,7 @@ So our initial loss will be closer to 0.
 2.values of elements of hidden layer are 1 and -1 a lot, which kills gradient and is bad for loss.
 To fix it, we need to initialise a better hidden layer.
 
+Divide the initialised weights by square root of fan_in.. Precise initialistion is not that important due to modern optimisation methods.
+
+Batch normalisation: using differntiable formulas to initialise values.
 
